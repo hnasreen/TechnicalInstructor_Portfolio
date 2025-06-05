@@ -21,7 +21,7 @@ const App = () => {
 
   const openResume = () => {
     window.open(
-      "https://res.cloudinary.com/dcq6ethny/image/upload/v1728309539/portfolio/kdo1jjrznrsieamgaj6n.pdf"
+      "https://res.cloudinary.com/dcq6ethny/image/upload/v1749152008/khixs9ubk8vam8p3lczh.pdf"
     );
   };
 
@@ -59,7 +59,7 @@ const App = () => {
             <li>
               <a href="#skills">skills</a>
             </li>
-           
+
             <li>
               <a href="#contact">Contact</a>
             </li>
@@ -156,30 +156,33 @@ const App = () => {
                   className="icon"
                   style={{ color: "black" }}
                 />
-                <h3 style={{ color: "rgb(59, 57, 57)" }}>Experience</h3>
+                <h3 style={{ color: "rgb(59, 57, 57)" }}>Work Experience</h3>
+                <p>Full Stack Developer | Dec 2024 - Present</p>
                 <p>RPA Developer | 4 Months</p>
                 <p>Data Administrator | 1 Year</p>
+                <p>Computer Science Teacher | 8 Months</p>
+                <p>Math Teacher | 1.4 Year</p>
               </div>
               <div className="details-container">
                 <FaGraduationCap className="icon" style={{ color: "black" }} />
                 <h3 style={{ color: "rgb(59, 57, 57)" }}>Education</h3>
-                <p>BCA | MCA</p>
+                <p>Masters in Computer applications</p>
+                <p>Bachelors in Computer applications</p>
               </div>
             </div>
             <div className="text-container">
               <p>
-                I am a motivated professional specializing in automation and
-                full-stack web development. With a proactive approach and quick
-                learning ability, I excel in adapting to new technologies and
-                solving technical challenges. My experience includes creating
-                efficient automation solutions and developing dynamic web
-                applications, backed by a strong foundation in data management.
+                I’m a passionate educator with experience teaching mathematics
+                and computer science following international curricula. I focus
+                on creating engaging, student-centered learning experiences that
+                foster curiosity and skill development.
                 <br />
-                <br />I have a proven track record in designing effective
-                workflows, conducting thorough testing, and improving data
-                accuracy. My focus is on leveraging technology to streamline
-                processes and drive operational efficiency, delivering practical
-                solutions for continuous improvement.
+                <br />
+                As a full stack developer skilled in the MERN stack and
+                certified in Robotic Process Automation (RPA), I build
+                efficient, user-friendly applications. I’m dedicated to
+                leveraging technology to enhance education and am pursuing
+                doctoral research at the intersection of these fields.
               </p>
             </div>
           </div>
@@ -204,7 +207,10 @@ const App = () => {
                   className="project-img"
                 />
                 <div className="project-info">
-                  <h2 className="experience-sub-title project-title" style={{color:'#353535'}}>
+                  <h2
+                    className="experience-sub-title project-title"
+                    style={{ color: "#353535" }}
+                  >
                     Job Seeking App
                   </h2>
                   <h5
@@ -217,11 +223,11 @@ const App = () => {
                       backgroundColor: "#F9F9F9", // Soft lavender background
                       borderRadius: "10px",
                       boxShadow: "0 4px 8px rgba(0, 0, 0, 0.1)", // Gentle shadow for a modern look
-                      height:'40px',
+                      height: "40px",
                       // textShadow:"2px 2px 4px rgba(0, 0, 0, 0.3)"
                     }}
                   >
-                    <span style={{ color: "#555555", fontWeight: "bold"}}>
+                    <span style={{ color: "#555555", fontWeight: "bold" }}>
                       Technologies used
                     </span>{" "}
                     <br />
@@ -277,7 +283,10 @@ const App = () => {
                   className="project-img"
                 />
                 <div className="project-info">
-                  <h2 className="experience-sub-title project-title" style={{ color:'#353535'}}>
+                  <h2
+                    className="experience-sub-title project-title"
+                    style={{ color: "#353535" }}
+                  >
                     PickYourStay
                   </h2>
                   <h5
@@ -290,11 +299,11 @@ const App = () => {
                       backgroundColor: "#F9F9F9", // Soft lavender background
                       borderRadius: "10px",
                       boxShadow: "0 4px 8px rgba(0, 0, 0, 0.1)", // Gentle shadow for a modern look
-                      height:'40px',
+                      height: "40px",
                       // textShadow:"2px 2px 4px rgba(0, 0, 0, 0.3)"
                     }}
                   >
-                    <span style={{ color: "#555555", fontWeight: "bold"}}>
+                    <span style={{ color: "#555555", fontWeight: "bold" }}>
                       Technologies used
                     </span>{" "}
                     <br />
@@ -350,7 +359,10 @@ const App = () => {
                   className="project-img"
                 />
                 <div className="project-info">
-                  <h2 className="experience-sub-title project-title" style={{ color:'#353535'}}>
+                  <h2
+                    className="experience-sub-title project-title"
+                    style={{ color: "#353535" }}
+                  >
                     Ecommerce App
                   </h2>
                   <h5
@@ -363,7 +375,7 @@ const App = () => {
                       backgroundColor: "#F9F9F9", // Soft lavender background
                       borderRadius: "10px",
                       boxShadow: "0 4px 8px rgba(0, 0, 0, 0.1)", // Gentle shadow for a modern look
-                      height:'40px',
+                      height: "40px",
                       // textShadow:"2px 2px 4px rgba(0, 0, 0, 0.3)"
                     }}
                   >
@@ -422,7 +434,10 @@ const App = () => {
                   className="project-img"
                 />
                 <div className="project-info">
-                  <h2 className="experience-sub-title project-title" style={{ color:'#353535'}}>
+                  <h2
+                    className="experience-sub-title project-title"
+                    style={{ color: "#353535" }}
+                  >
                     Gmail Clone
                   </h2>
                   <h5
@@ -432,10 +447,10 @@ const App = () => {
                       fontFamily: "Arial, sans-serif",
                       fontWeight: "500",
                       padding: "12px 24px",
-                      backgroundColor:"#F9F9F9", // Soft lavender background
+                      backgroundColor: "#F9F9F9", // Soft lavender background
                       borderRadius: "10px",
-                      boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.1)", 
-                      height:'40px',
+                      boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.1)",
+                      height: "40px",
                       // textShadow:"2px 2px 4px rgba(0, 0, 0, 0.3)"
                     }}
                   >
@@ -497,8 +512,68 @@ const App = () => {
         <h1 className="title">Experience</h1>
 
         <div className="experience-details-container">
-          <div className="about-containers">
-            <div className="details-container" style={{ textAlign: "center" }}>
+          <div className="about-containers-experience">
+            <div
+              className="details-container-experience"
+              style={{ textAlign: "center" }}
+            >
+              <h2 className="experience-sub-title">
+                Mathematics and Computer Science Teacher
+              </h2>
+              <p style={{ fontWeight: "normal", marginBottom: "16px" }}>
+                Experienced in teaching Mathematics and Computer Science to
+                primary and secondary students, with a strong background in the
+                Cambridge and Edexcel UK curricula. I designed engaging,
+                concept-based lessons that promoted logical thinking and
+                real-world application. I incorporated digital tools and
+                hands-on activities to enhance understanding and provided
+                personalized support to strengthen each student’s academic
+                foundation.
+              </p>
+
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
+              >
+                <SiCountingworkspro style={{ color: "rgb(59, 57, 57)" }} />
+                <h3 style={{ marginLeft: "8px", color: "rgb(59, 57, 57)" }}>
+                  Microsoft Office
+                </h3>
+              </div>
+            </div>
+            <div
+              className="details-container-experience"
+              style={{ textAlign: "center" }}
+            >
+              <h2 className="experience-sub-title">Full Stack Developer</h2>
+              <p style={{ fontWeight: "normal", marginBottom: "16px" }}>
+                Contributed to building and enhancing Sparkle.io, a SaaS
+                platform for cold outreach and sales automation. Developed admin
+                features, integrated third-party tools, improved user
+                onboarding, and implemented frontend validations—all using the
+                MERN stack.
+              </p>
+
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
+              >
+                <SiCountingworkspro style={{ color: "rgb(59, 57, 57)" }} />
+                <h3 style={{ marginLeft: "8px", color: "rgb(59, 57, 57)" }}>
+                  MERN Stack
+                </h3>
+              </div>
+            </div>
+            <div
+              className="details-container-experience"
+              style={{ textAlign: "center" }}
+            >
               <h2 className="experience-sub-title">RPA Developer</h2>
               <p style={{ fontWeight: "normal", marginBottom: "16px" }}>
                 Developed and tested automation solutions using Automation
@@ -522,7 +597,10 @@ const App = () => {
               </div>
             </div>
 
-            <div className="details-container" style={{ textAlign: "center" }}>
+            <div
+              className="details-container-experience"
+              style={{ textAlign: "center" }}
+            >
               <h2 className="experience-sub-title">Data Administrator</h2>
               <p style={{ fontWeight: "normal", marginBottom: "16px" }}>
                 Conducted data analysis and validation to ensure accuracy and
@@ -561,6 +639,9 @@ const App = () => {
             {" "}
             {/* Container for all skills */}
             {[
+              "Teaching Material Development",
+              "Lesson Planning",
+              "Classroom Management",
               "ReactJS",
               "MongoDB",
               "NodeJS",

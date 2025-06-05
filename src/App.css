@@ -557,3 +557,119 @@ footer {
 footer p {
   text-align: center;
 }
+
+.experience-details-container {
+  max-width: 1200px; /* Set maximum width for the entire section */
+  margin: 0 auto; /* Center the container */
+  padding: 0 1rem; /* Add some padding on sides */
+}
+
+.about-containers-experience {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  scroll-behavior: smooth;
+  /* Ensure it doesn't exceed parent width */
+  width: 100%;
+  max-width: 100%;
+}
+
+.details-container-experience {
+  flex: 0 0 280px; /* Reduced width for better fit */
+  min-width: 280px; /* Ensure minimum width */
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  user-select: none;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.details-container-experience:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.experience-sub-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1f2937;
+  line-height: 1.3;
+  min-height: 2.6rem; /* Ensure consistent height for titles */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.details-container-experience p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+  text-align: left; /* Better readability */
+  min-height: 120px; /* Consistent height for descriptions */
+}
+
+/* Scrollbar styling for better UX */
+.about-containers-experience::-webkit-scrollbar {
+  height: 6px;
+}
+
+.about-containers-experience::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.about-containers-experience::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.about-containers-experience::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* For Firefox */
+.about-containers-experience {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .experience-details-container {
+    padding: 0 0.5rem;
+  }
+  
+  .details-container-experience {
+    flex: 0 0 260px;
+    min-width: 260px;
+    padding: 1.25rem;
+  }
+  
+  .about-containers-experience {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .details-container-experience {
+    flex: 0 0 240px;
+    min-width: 240px;
+    padding: 1rem;
+  }
+  
+  .experience-sub-title {
+    font-size: 1rem;
+  }
+  
+  .details-container-experience p {
+    font-size: 0.85rem;
+    min-height: 100px;
+  }
+}
