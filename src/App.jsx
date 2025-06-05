@@ -107,7 +107,7 @@ const App = () => {
         <div className="section__text">
           <p className="section__text__p1">Hello, I'm</p>
           <h1 className="title">Nasreen</h1>
-          <p className="section__text__p2">Full Stack Developer</p>
+          {/* <p className="section__text__p2">Full Stack Developer</p> */}
           <div className="btns-container">
             <button className="btn btn-color-2" onClick={openResume}>
               Download CV
