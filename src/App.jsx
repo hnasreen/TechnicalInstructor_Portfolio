@@ -21,7 +21,7 @@ const App = () => {
 
   const openResume = () => {
     window.open(
-      "https://res.cloudinary.com/dcq6ethny/image/upload/v1749152008/khixs9ubk8vam8p3lczh.pdf"
+      "https://res.cloudinary.com/dcq6ethny/image/upload/v1770544809/nz6b0ieahyfrmr6qhywm.pdf"
     );
   };
 
