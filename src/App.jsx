@@ -157,11 +157,9 @@ const App = () => {
                   style={{ color: "black" }}
                 />
                 <h3 style={{ color: "rgb(59, 57, 57)" }}>Work Experience</h3>
-                <p>Full Stack Developer | Dec 2024 - Present</p>
-                <p>RPA Developer | 4 Months</p>
-                <p>Data Administrator | 1 Year</p>
-                <p>Computer Science Teacher | 8 Months</p>
-                <p>Math Teacher | 1.4 Year</p>
+                <p>Device Associate, Amazon</p>
+                <p>Software Developer, Joy Technologies</p>
+                <p>RPA Developer, Pro Global</p>
               </div>
               <div className="details-container">
                 <FaGraduationCap className="icon" style={{ color: "black" }} />
@@ -172,17 +170,11 @@ const App = () => {
             </div>
             <div className="text-container">
               <p>
-                I’m a passionate educator with experience teaching mathematics
-                and computer science following international curricula. I focus
-                on creating engaging, student-centered learning experiences that
-                foster curiosity and skill development.
-                <br />
-                <br />
-                As a full stack developer skilled in the MERN stack and
-                certified in Robotic Process Automation (RPA), I build
-                efficient, user-friendly applications. I’m dedicated to
-                leveraging technology to enhance education and am pursuing
-                doctoral research at the intersection of these fields.
+              I am a Software Professional with hands-on experience in both development and testing. My journey spans full stack web development, manual testing, and process automation, allowing me to understand software from both the builder’s and the quality assurance perspective.
+<br/>
+I enjoy developing scalable web applications using modern technologies while also ensuring stability through structured functional and non-functional testing. With experience in tools like Jira, TestRail, Automation Anywhere, and modern JavaScript frameworks, I focus on delivering reliable, efficient, and user-friendly solutions.
+<br/>
+I thrive in collaborative environments, continuously learning, improving workflows, and contributing to high-quality software delivery in fast-paced corporate settings.
               </p>
             </div>
           </div>
@@ -518,20 +510,13 @@ const App = () => {
               style={{ textAlign: "center" }}
             >
               <h2 className="experience-sub-title">
-                Mathematics and Computer Science Teacher
+                Device Associate
               </h2>
               <p style={{ fontWeight: "normal", marginBottom: "16px" }}>
-                Experienced in teaching Mathematics and Computer Science to
-                primary and secondary students, with a strong background in the
-                Cambridge and Edexcel UK curricula. I designed engaging,
-                concept-based lessons that promoted logical thinking and
-                real-world application. I incorporated digital tools and
-                hands-on activities to enhance understanding and provided
-                personalized support to strengthen each student’s academic
-                foundation.
+                Perform end-to-end device and software validation including functional, regression, sanity, usability, and non-functional testing. Manage defect tracking in Jira and test case execution in TestRail while collaborating with development teams to ensure product stability, performance, and quality before release.
               </p>
 
-              <div
+              {/* <div
                 style={{
                   display: "flex",
                   alignItems: "center",
@@ -542,7 +527,7 @@ const App = () => {
                 <h3 style={{ marginLeft: "8px", color: "rgb(59, 57, 57)" }}>
                   Microsoft Office
                 </h3>
-              </div>
+              </div> */}
             </div>
             <div
               className="details-container-experience"
@@ -557,7 +542,7 @@ const App = () => {
                 MERN stack.
               </p>
 
-              <div
+              {/* <div
                 style={{
                   display: "flex",
                   alignItems: "center",
@@ -568,7 +553,7 @@ const App = () => {
                 <h3 style={{ marginLeft: "8px", color: "rgb(59, 57, 57)" }}>
                   MERN Stack
                 </h3>
-              </div>
+              </div> */}
             </div>
             <div
               className="details-container-experience"
@@ -583,7 +568,7 @@ const App = () => {
                 processes.
               </p>
 
-              <div
+              {/* <div
                 style={{
                   display: "flex",
                   alignItems: "center",
@@ -594,10 +579,10 @@ const App = () => {
                 <h3 style={{ marginLeft: "8px", color: "rgb(59, 57, 57)" }}>
                   Automation Anywhere A360
                 </h3>
-              </div>
+              </div> */}
             </div>
 
-            <div
+            {/* <div
               className="details-container-experience"
               style={{ textAlign: "center" }}
             >
@@ -622,7 +607,7 @@ const App = () => {
                   Microsoft Office
                 </h3>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
         <MdKeyboardDoubleArrowDown
@@ -639,9 +624,9 @@ const App = () => {
             {" "}
             {/* Container for all skills */}
             {[
-              "Teaching Material Development",
-              "Lesson Planning",
-              "Classroom Management",
+              "TamperMonkey",
+              "JIRA",
+              "TestRail",
               "ReactJS",
               "MongoDB",
               "NodeJS",
